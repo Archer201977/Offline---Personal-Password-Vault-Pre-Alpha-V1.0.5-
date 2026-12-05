@@ -6,28 +6,45 @@
 
 **A simple, offline password manager for Windows.**
 
+## ⬇️ Download for Windows
+
+**[DOWNLOAD PERSONAL PASSWORD VAULT – WINDOWS ZIP](https://github.com/Archer201977/Offline---Personal-Password-Vault-Pre-Alpha-V1.0.5-/releases/tag/v1.0.5-pre-alpha)**
+
+No Python installation required.
+
+1. Download the Windows ZIP package.
+2. Extract the complete folder.
+3. Open the extracted folder.
+4. Run `PersonalPasswordVault.exe`.
+
+> **Please Note:** This is an early development release intended for testing and community feedback. It has not undergone an independent security audit. Do not use it as your only password storage solution.
+
+---
+
+## About the Project
+
 Personal Password Vault is a desktop application designed to help users store and manage their passwords locally, without relying on cloud storage or online accounts.
 
 The project was created with simplicity, privacy, and accessibility in mind, especially for people who want a straightforward way to manage their credentials.
 
-> **Project Status: Pre-Alpha**
->
-> This application is still under development and is available for early testing and community feedback. It has not undergone an independent security audit. Please do not rely on it as your only password storage solution.
+The goal is to provide a simple password management experience without requiring users to create online accounts or depend on cloud-based password storage.
 
 ## Features
 
 - **Local Encrypted Storage** – Stores account information in an encrypted local vault.
 - **Master Password Protection** – Protects access to your personal vault.
-- **Mandatory Recovery Setup** – Requires three recovery questions and answers when setting up a new vault.
-- **Password Recovery** – Allows users to reset their master password using configured recovery answers.
+- **Recovery Questions** – Allows users to configure three recovery questions and answers to recover access if they forget their master password.
+- **Password Recovery** – Reset the master password using configured recovery answers.
 - **Account Management** – Add, edit, delete, and organize saved accounts.
-- **Category Management** – Create, rename, and delete categories.
+- **Category Management** – Create, rename, and delete custom categories.
 - **Password Generator** – Generate passwords for your accounts.
-- **Search** – Find saved account information and notes.
+- **Search** – Find saved account information, usernames, categories, and notes.
 - **Encrypted Backup and Restore** – Create encrypted vault backups and restore them when needed.
 - **Excel Export** – Export account information to an Excel spreadsheet.
+- **Clipboard Protection** – Automatically clears copied passwords after 30 seconds, provided the clipboard still contains the copied value.
 - **Dark and Light Themes** – Choose your preferred appearance.
 - **System Tray Support** – Keep the application accessible from the Windows system tray.
+- **Single Instance Protection** – Helps prevent multiple instances of the application from running simultaneously.
 
 ## Technology
 
@@ -35,21 +52,21 @@ Built using:
 
 - Python
 - PySide6
-- Cryptography (AES-256-GCM)
-- Argon2id
-- OpenPyXL
+- Cryptography – AES-256-GCM
+- Argon2id – Password-based key derivation
+- OpenPyXL – Excel export
 
 ## Installation
 
 ### Windows Executable
 
-1. Visit the GitHub Releases section.
-2. Download the Windows ZIP package.
+1. Visit the [GitHub Releases page](https://github.com/Archer201977/Offline---Personal-Password-Vault-Pre-Alpha-V1.0.5-/releases).
+2. Download `PersonalPasswordVault.zip`.
 3. Extract the complete ZIP archive.
-4. Open the extracted folder.
+4. Open the extracted application folder.
 5. Run `PersonalPasswordVault.exe`.
 
-Keep the entire extracted application folder together. Do not distribute or move only the executable.
+**Important:** Keep the entire extracted application folder together. Do not move or distribute only the executable.
 
 ### Run from Source
 
@@ -84,7 +101,7 @@ Build:
 py -m PyInstaller --noconfirm --clean --windowed --onedir --name PersonalPasswordVault --add-data "vault_icon.png;." --icon vault_icon.ico main.py
 ```
 
-The executable will be generated inside:
+The executable and its required files will be generated inside:
 
 ```text
 dist/PersonalPasswordVault/
@@ -102,10 +119,12 @@ The application stores its encrypted vault locally in the Windows user profile:
 
 The application is designed for local storage and does not require cloud synchronization.
 
-**Important:**
+Your vault data is stored separately from the application installation folder.
+
+### Important Security Reminders
 
 - Keep your master password safe.
-- Configure your recovery questions carefully.
+- Configure your recovery questions and answers after creating your vault.
 - Choose recovery answers that are difficult for others to guess.
 - Maintain regular encrypted backups.
 - Losing your master password and the ability to complete recovery may result in permanent loss of access to your vault.
@@ -114,9 +133,9 @@ The application is designed for local storage and does not require cloud synchro
 
 ## Security Disclaimer
 
-The application uses AES-256-GCM encryption and Argon2id-based key derivation.
+The application uses AES-256-GCM encryption and Argon2id-based key derivation to protect locally stored vault data.
 
-However, this project is still in Pre-Alpha and has not undergone an independent security audit or formal penetration testing.
+However, this project is still in its Pre-Alpha development stage. It has not undergone an independent security audit, formal penetration testing, or comprehensive third-party security review.
 
 No software should be considered completely secure.
 
@@ -130,6 +149,8 @@ Development was carried out in collaboration with **OpenAI's ChatGPT**, which as
 
 Project direction, feature planning, design feedback, testing, and development decisions were provided by Archie.
 
+The project is shared with the intention of making password management simpler and more accessible to everyone.
+
 ## Community Contributions
 
 Community feedback, bug reports, suggestions, and contributions are welcome.
@@ -141,32 +162,50 @@ If you encounter a problem, please open a GitHub Issue and include:
 - Steps to reproduce the problem.
 - Any relevant error messages.
 
-**For your security, never include:**
+**For your security, never include the following in bug reports:**
 
 - Your master password.
 - Actual account passwords.
 - Recovery answers.
 - Your personal `vault.pvlt` file.
+- Encrypted personal backups.
 - Unencrypted Excel exports containing credentials.
 
 ## Support This Project ❤️
 
-If you find Personal Password Vault useful and would like to support its continued development, donations are greatly appreciated.
+Personal Password Vault is an independent community-focused project. Developing, maintaining, testing, and improving software takes time and effort.
 
-Your support will help me dedicate more time to improving the application, fixing bugs, adding features, and working on other community-focused projects.
+If you find this application useful and would like to support its continued development, donations are greatly appreciated.
+
+Your support will help me dedicate more time to:
+
+- Improving the application.
+- Fixing bugs and addressing reported issues.
+- Developing new features.
+- Improving the user experience.
+- Working on other projects that may benefit the community.
 
 **Every contribution, no matter how small, makes a difference.**
 
-You can send your support through PayPal:
+### Buy Me a Coffee ☕
 
-**PayPal:** archer201977@gmail.com
+You can send any amount through PayPal:
 
-Thank you for trying the application, sharing feedback, and supporting independent development. Your encouragement helps keep this project moving forward!
+**PayPal:** [Support via PayPal](https://www.paypal.com/paypalme/)
+
+Alternatively, you can send support directly to:
+
+**archer201977@gmail.com**
+
+Thank you for trying the application, sharing feedback, reporting issues, and supporting independent development.
+
+Your encouragement helps keep this project moving forward!
 
 ## License
 
-This project is licensed under the MIT License. See the `LICENSE` file.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
 **Built with the goal of making password management simpler, private, and accessible.**
+
