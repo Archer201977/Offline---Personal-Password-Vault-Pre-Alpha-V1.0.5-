@@ -3,7 +3,7 @@
 **Application Version:** 1.0.5  
 **Development Build:** V8.7.2  
 **Release Stage:** Pre-Alpha
-**OS:** Windows 11
+**OS:** Windows 11 (latest update release)
 **Other OS:** MAC (Plaaned)
 
 **A simple, offline password manager for Windows.**
