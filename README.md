@@ -149,6 +149,20 @@ If you encounter a problem, please open a GitHub Issue and include:
 - Your personal `vault.pvlt` file.
 - Unencrypted Excel exports containing credentials.
 
+## Support This Project ❤️
+
+If you find Personal Password Vault useful and would like to support its continued development, donations are greatly appreciated.
+
+Your support will help me dedicate more time to improving the application, fixing bugs, adding features, and working on other community-focused projects.
+
+**Every contribution, no matter how small, makes a difference.**
+
+You can send your support through PayPal:
+
+**PayPal:** archer201977@gmail.com
+
+Thank you for trying the application, sharing feedback, and supporting independent development. Your encouragement helps keep this project moving forward!
+
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file.
