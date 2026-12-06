@@ -48,6 +48,13 @@ The goal is to provide a simple password management experience without requiring
 - **System Tray Support** – Keep the application accessible from the Windows system tray.
 - **Single Instance Protection** – Helps prevent multiple instances of the application from running simultaneously.
 
+<img width="1122" height="752" alt="Untitled-1" src="https://github.com/user-attachments/assets/100b0e5f-df7b-4c87-91dc-3ae74c8eecb8" />
+<img width="1122" height="752" alt="Untitled-1" src="https://github.com/user-attachments/assets/2d4db4a7-b9a4-42c6-b07a-000e44cd370d" />
+<img width="1122" height="752" alt="Untitled-1" src="https://github.com/user-attachments/assets/a46dff73-e1f4-4f0c-83af-4951c0ee061e" />
+<img width="1122" height="752" alt="Untitled-1" src="https://github.com/user-attachments/assets/7dcc4a7b-e31f-4d9d-950a-b1424c32735a" />
+<img width="1122" height="752" alt="Untitled-1" src="https://github.com/user-attachments/assets/4212b1a8-7220-4d51-8488-61363ad45f3e" />
+
+
 ## Technology
 
 Built using:
