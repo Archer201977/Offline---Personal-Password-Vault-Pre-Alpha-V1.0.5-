@@ -200,7 +200,7 @@ Your support will help me dedicate more time to:
 
 You can send any amount through PayPal:
 
-**PayPal:** [Support via PayPal](https://www.paypal.com/paypalme/)
+**PayPal: archer201977@gmail.com**
 
 Alternatively, you can send support directly to:
 
