@@ -152,7 +152,7 @@ Use this application for testing and experimentation at your own discretion. Kee
 
 ## Development and Credits
 
-This project was initiated and directed by **Archie Valderrosa**.
+Created and developed by **Archie Valderrosa**, with coding and implementation assistance from OpenAI's ChatGPT.
 
 Development was carried out in collaboration with **OpenAI's ChatGPT**, which assisted with code debugging, troubleshooting, and feature implementation.
 
