@@ -154,7 +154,7 @@ Use this application for testing and experimentation at your own discretion. Kee
 
 This project was initiated and directed by **Archie Valderrosa**.
 
-Development was carried out in collaboration with **OpenAI's ChatGPT**, which assisted with code generation, debugging, troubleshooting, and feature implementation.
+Development was carried out in collaboration with **OpenAI's ChatGPT**, which assisted with code debugging, troubleshooting, and feature implementation.
 
 Project direction, feature planning, design feedback, testing, and development decisions were provided by Archie.
 
