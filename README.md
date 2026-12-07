@@ -200,10 +200,6 @@ Your support will help me dedicate more time to:
 
 You can send any amount through PayPal:
 
-**PayPal: archer201977@gmail.com**
-
-Alternatively, you can send support directly to:
-
 **archer201977@gmail.com**
 
 Thank you for trying the application, sharing feedback, reporting issues, and supporting independent development.
